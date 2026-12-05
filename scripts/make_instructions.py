@@ -2,7 +2,7 @@
 import yaml
 
 C = lambda check, value=None: {"check": check, **({"value": value} if value is not None else {})}  # noqa: E731
-I = [
+TASKS = [
 ("Write a one-sentence description of the Moon. Use exactly 12 words.", [C("exact_words", 12)], ["length"]),
 ("Describe a cat in at most 15 words.", [C("max_words", 15)], ["length"]),
 ("Write at least 40 words about why sleep matters.", [C("min_words", 40)], ["length"]),
@@ -29,7 +29,7 @@ I = [
 ("Return JSON with keys \"title\" and \"tags\" for a blog post about gardening. Only the JSON, no explanation.", [C("valid_json"), C("json_keys", ["title", "tags"])], ["json"]),
 ]
 cases = [{"id": f"i{n:02d}", "vars": {"task": t}, "expect": c, "tags": tags}
-         for n, (t, c, tags) in enumerate(I, 1)]
+         for n, (t, c, tags) in enumerate(TASKS, 1)]
 doc = {"name": "instructions",
        "description": "Follow instructions whose constraints (length, case, keywords, format, JSON) are verified by code.",
        "scorer": "constraints", "cases": cases}
