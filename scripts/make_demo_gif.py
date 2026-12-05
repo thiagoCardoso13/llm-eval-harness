@@ -46,9 +46,11 @@ for a, b in STEPS:
     cmd = f"llmeval compare {a} {b}"
     done = done[-1:] if len(done) > 1 else done   # keep the screen readable
     for i in range(0, len(cmd) + 1, 4):
-        frames.append(frame(done, cmd[:i])); durs.append(60)
+        frames.append(frame(done, cmd[:i]))
+        durs.append(60)
     lines, rc = run(a, b)
     done = done + [(cmd, lines, rc)]
-    frames.append(frame(done)); durs.append(3200)
+    frames.append(frame(done))
+    durs.append(3200)
 frames[0].save("docs/demo.gif", save_all=True, append_images=frames[1:], duration=durs, loop=0, optimize=True)
 print(len(frames), "frames")
