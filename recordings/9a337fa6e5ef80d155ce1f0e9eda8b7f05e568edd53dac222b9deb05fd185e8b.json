@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Sleep matters because it allows the human body and mind to repair, rejuvenate, and consolidate memories. Adequate rest strengthens the immune system, regulates metabolism, and stabilizes mood. Without enough sleep, cognitive function, focus, and overall physical health decline significantly over time.",
+ "input_tokens": 35,
+ "output_tokens": 51,
+ "latency_ms": 841
+}

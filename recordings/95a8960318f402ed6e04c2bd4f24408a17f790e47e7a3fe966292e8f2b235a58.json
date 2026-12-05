@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "{\"score\": 3, \"reason\": \"The answer mentions the €4M raise and expansion but fails to mention that the company is not yet profitable.\"}",
+ "input_tokens": 199,
+ "output_tokens": 33,
+ "latency_ms": 34205
+}

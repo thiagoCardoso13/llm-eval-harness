@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Positive feedback",
+ "input_tokens": 33,
+ "output_tokens": 2,
+ "latency_ms": 946
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The rhythmic pulse of the tides will continue to shape the shoreline forever.",
+ "input_tokens": 18,
+ "output_tokens": 14,
+ "latency_ms": 534
+}

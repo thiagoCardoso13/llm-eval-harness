@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Vibrant plazas and golden beaches across Spain are bathed in endless sunshine.",
+ "input_tokens": 24,
+ "output_tokens": 14,
+ "latency_ms": 2453
+}

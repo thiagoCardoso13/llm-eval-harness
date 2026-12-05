@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To solve the problem, follow these steps:\n\n1.  **Calculate the total cost of the muffins:** Ana buys 7 muffins at 3 euros each.\n    7 muffins × 3 euros/muffin = 21 euros.\n\n2.  **Calculate the change:** Ana pays with a 50 euro note. Subtract the total cost from the amount paid.\n    50 euros - 21 euros = 29 euros.\n\nAna gets 29 euros of change.\n\nAnswer: 29",
+ "input_tokens": 64,
+ "output_tokens": 110,
+ "latency_ms": 813
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "endless blue waves whisper secrets to the shore.",
+ "input_tokens": 22,
+ "output_tokens": 10,
+ "latency_ms": 1061
+}

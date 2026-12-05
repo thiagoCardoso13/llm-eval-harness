@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Reading room closed for repairs until 28 April.",
+ "input_tokens": 70,
+ "output_tokens": 11,
+ "latency_ms": 559
+}

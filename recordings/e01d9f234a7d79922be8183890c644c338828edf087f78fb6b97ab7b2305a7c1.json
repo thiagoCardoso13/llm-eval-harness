@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "- It improves cardiovascular health and strengthens the heart.\n- It helps regulate mood and reduces symptoms of anxiety and depression.",
+ "input_tokens": 20,
+ "output_tokens": 24,
+ "latency_ms": 566
+}

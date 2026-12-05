@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "By a close 7-6 vote, the town council approved a new riverside bike lane that will eliminate 40 parking spaces and begin construction in September. Opponents now plan to request a public consultation.",
+ "input_tokens": 72,
+ "output_tokens": 42,
+ "latency_ms": 3958
+}

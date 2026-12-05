@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Soft gray clouds release their silver tears,\nWashing away the dust of passing years.",
+ "input_tokens": 39,
+ "output_tokens": 18,
+ "latency_ms": 766
+}

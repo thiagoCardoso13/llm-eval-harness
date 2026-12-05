@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The granite peaks ascend to touch the sky,\nWhere eagles soar and silent shadows sleep,\nBeneath the clouds the jagged summits lie,\nA frozen watch the ancient giants keep.",
+ "input_tokens": 36,
+ "output_tokens": 37,
+ "latency_ms": 1688
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "A sleek, independent creature of silent grace, sharp claws, and mesmerizing, watchful eyes.",
+ "input_tokens": 13,
+ "output_tokens": 18,
+ "latency_ms": 2185
+}

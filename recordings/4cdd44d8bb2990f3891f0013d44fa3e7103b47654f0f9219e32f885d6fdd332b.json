@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "The library remained entirely **quiet**, save for the soft rustle of turning pages. Rows of tall wooden **shelves** stretched endlessly toward the high ceiling, packed with centuries of knowledge.",
+ "input_tokens": 20,
+ "output_tokens": 38,
+ "latency_ms": 1533
+}

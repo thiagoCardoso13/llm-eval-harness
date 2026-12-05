@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "the deep blue sea stretches endlessly toward the horizon.",
+ "input_tokens": 22,
+ "output_tokens": 10,
+ "latency_ms": 579
+}

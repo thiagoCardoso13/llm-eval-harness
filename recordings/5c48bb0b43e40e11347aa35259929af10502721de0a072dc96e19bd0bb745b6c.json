@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Software update fixes bugs and adds battery-saving mode.",
+ "input_tokens": 62,
+ "output_tokens": 11,
+ "latency_ms": 1942
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "- Build small projects consistently to apply what you learn rather than just reading or watching tutorials\n- Break large, complex problems down into smaller, manageable steps before writing any code\n- Read and debug other people's code to understand different problem-solving approaches and learn best practices",
+ "input_tokens": 24,
+ "output_tokens": 55,
+ "latency_ms": 932
+}

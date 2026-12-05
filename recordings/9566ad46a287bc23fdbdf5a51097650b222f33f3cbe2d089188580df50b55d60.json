@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The bright moon orbits our planet while reflecting light across the night.",
+ "input_tokens": 19,
+ "output_tokens": 13,
+ "latency_ms": 1118
+}

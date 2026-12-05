@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Error crítico pago",
+ "input_tokens": 40,
+ "output_tokens": 3,
+ "latency_ms": 682
+}

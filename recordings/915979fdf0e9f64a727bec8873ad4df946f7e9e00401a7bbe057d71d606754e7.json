@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Billing error overcharge",
+ "input_tokens": 45,
+ "output_tokens": 4,
+ "latency_ms": 573
+}

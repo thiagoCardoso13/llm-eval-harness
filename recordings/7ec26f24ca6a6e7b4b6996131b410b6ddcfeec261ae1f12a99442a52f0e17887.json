@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Startup raises €4M to expand reusable packaging.",
+ "input_tokens": 68,
+ "output_tokens": 10,
+ "latency_ms": 1031
+}

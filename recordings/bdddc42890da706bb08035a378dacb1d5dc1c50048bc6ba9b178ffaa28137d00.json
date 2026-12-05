@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "A brilliant gradient of amber and violet crept across the horizon, chasing the lingering shadows away and setting the waking world ablaze with golden light.",
+ "input_tokens": 15,
+ "output_tokens": 27,
+ "latency_ms": 15398
+}

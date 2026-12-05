@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "fast trains move quickly across the country every single day",
+ "input_tokens": 23,
+ "output_tokens": 10,
+ "latency_ms": 1845
+}

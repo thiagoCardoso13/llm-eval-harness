@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Reembolso cobro doble suscripción marzo",
+ "input_tokens": 43,
+ "output_tokens": 9,
+ "latency_ms": 1469
+}

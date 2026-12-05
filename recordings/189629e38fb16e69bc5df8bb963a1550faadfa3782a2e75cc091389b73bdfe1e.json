@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The granite peaks ascend to touch the sky,\nWhere ancient snows in silent shadows lie.\nThey stand as giants carved in stone and light,\nTo guard the world throughout the endless night.",
+ "input_tokens": 15,
+ "output_tokens": 40,
+ "latency_ms": 787
+}

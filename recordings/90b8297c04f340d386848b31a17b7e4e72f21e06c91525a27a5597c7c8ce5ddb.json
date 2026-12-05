@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Spain offers visitors endless sunshine and vibrant culture.",
+ "input_tokens": 45,
+ "output_tokens": 9,
+ "latency_ms": 2356
+}

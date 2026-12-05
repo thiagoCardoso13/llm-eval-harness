@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "The museum's new exhibition features 120 photographs of fishing villages taken",
+ "input_tokens": 265,
+ "output_tokens": 16,
+ "latency_ms": 3893
+}

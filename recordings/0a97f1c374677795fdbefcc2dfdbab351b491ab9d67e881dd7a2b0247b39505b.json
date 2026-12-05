@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The company is launching a six-month trial of a four-day work week with no change to salaries, utilizing a rotating schedule to maintain five-day customer support. Management will evaluate productivity and staff feedback to determine if the change will become permanent.",
+ "input_tokens": 78,
+ "output_tokens": 50,
+ "latency_ms": 1345
+}

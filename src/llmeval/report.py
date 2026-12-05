@@ -33,6 +33,9 @@ code{font-size:13px}
 """
 
 
+MAX_CHANGES = 8
+
+
 def pct(x: float) -> str:
     return f"{100 * x:.0f}%"
 
@@ -42,7 +45,7 @@ def _summary_row(info: RunInfo, results: list[CaseResult]) -> str:
     ok = sum(r.passed for r in results)
     lo, hi = wilson(ok, n)
     mean = sum(r.score for r in results) / n if n else 0.0
-    lat = sorted(r.latency_ms for r in results if not r.cached and r.latency_ms) or [0]
+    lat = sorted(r.latency_ms for r in results if r.latency_ms) or [0]
     toks = sum((r.input_tokens or 0) + (r.output_tokens or 0) for r in results)
     errs = sum(1 for r in results if r.error)
     return (
@@ -104,7 +107,8 @@ def render_report(title: str, runs: list[tuple[RunInfo, list[CaseResult]]],
         if c.skipped:
             parts.append(f"<div class='mut'>Left out (error or missing in one run): "
                          f"{escape(', '.join(c.skipped))}</div>")
-        for ch in c.changes:
+        shown = c.changes[:MAX_CHANGES]
+        for ch in shown:
             mark = "bad" if ch.kind == "regression" else "ok"
             tags = "".join(f"<span class='tag'>{escape(t)}</span>" for t in ch.tags)
             parts.append(
@@ -112,6 +116,8 @@ def render_report(title: str, runs: list[tuple[RunInfo, list[CaseResult]]],
                 f"<table><tr><th>{escape(la)}</th><th>{escape(lb)}</th></tr><tr>"
                 f"<td><pre>{escape(ch.output_a[:600])}</pre></td>"
                 f"<td><pre>{escape(ch.output_b[:600])}</pre></td></tr></table>")
+        if len(c.changes) > len(shown):
+            parts.append(f"<p class='mut'>… and {len(c.changes) - len(shown)} more changed cases.</p>")
         parts.append("</div>")
     parts.append("<h2>Failed cases</h2>")
     for info, results in runs:

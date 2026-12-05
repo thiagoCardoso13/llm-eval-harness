@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The horizon ignites in a slow, molten bleed of amber and violet, pulling the world out of the retreating shadows.",
+ "input_tokens": 15,
+ "output_tokens": 24,
+ "latency_ms": 1928
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Billing currency change",
+ "input_tokens": 35,
+ "output_tokens": 3,
+ "latency_ms": 31375
+}

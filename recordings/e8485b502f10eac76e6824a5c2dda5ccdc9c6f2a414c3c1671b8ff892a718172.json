@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "- Improves cardiovascular health\n- Increases muscle strength",
+ "input_tokens": 41,
+ "output_tokens": 9,
+ "latency_ms": 660
+}

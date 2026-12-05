@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The town council narrowly approved a new riverfront bike lane that will begin construction in September and eliminate 40 parking spaces. In response, opponents are seeking a public consultation on the project.",
+ "input_tokens": 72,
+ "output_tokens": 38,
+ "latency_ms": 2209
+}

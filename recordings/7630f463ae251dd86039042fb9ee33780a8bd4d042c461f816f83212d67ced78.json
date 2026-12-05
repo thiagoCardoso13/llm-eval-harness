@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "The library's main reading room will be closed for repairs from 3 March to 28 April, while study spaces temporarily move to the first floor. During this period, the children's section and borrowing desk remain open, and members will receive a two-week loan extension.",
+ "input_tokens": 80,
+ "output_tokens": 58,
+ "latency_ms": 1215
+}

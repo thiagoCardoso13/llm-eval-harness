@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Golden light spills across the waking horizon, chasing the cool shadows of night away.",
+ "input_tokens": 36,
+ "output_tokens": 16,
+ "latency_ms": 2588
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "To find the total capacity of the water tank, we can follow these steps:\n\n1. Let $T$ be the total capacity of the tank in litres.\n2. Initially, the tank is 40% full, which means it contains $0.40 \\times T$ litres of water.\n3. After adding 90 litres, the tank becomes 70% full, which means it contains $0.70 \\times T$ litres of water.\n4. We can set up the following equation:\n   $$0.40 \\times T + 90 = 0.70 \\times T$$\n5. Subtract $0.40 \\times T$ from both sides:\n   $$90 = 0.70 \\times T - 0.40 \\times T$$\n   $$90 = 0.30 \\times T$$\n6. Solve for $T$ by dividing 90 by 0.30:\n   $$T = \\frac{90}{0.30} = 300$$\n\nAnswer: 300",
+ "input_tokens": 63,
+ "output_tokens": 240,
+ "latency_ms": 1638
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "To find out how much change Ana gets, we can follow these steps:\n\n1. **Calculate the total cost of the muffins:** Ana buys 7 muffins, and each muffin costs 3 euros. \n   $$\\text{Total cost} = 7 \\times 3 = 21 \\text{ euros}$$\n\n2. **Calculate the change:** Ana pays with a 50 euro note. We subtract the total cost from the amount she paid.\n   $$\\text{Change} = 50 - 21 = 29 \\text{ euros}$$\n\nAnswer: 29",
+ "input_tokens": 64,
+ "output_tokens": 125,
+ "latency_ms": 914
+}

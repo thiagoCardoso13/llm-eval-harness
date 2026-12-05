@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "I LOVE DRINKING HOT COFFEE EVERY MORNING.",
+ "input_tokens": 35,
+ "output_tokens": 12,
+ "latency_ms": 622
+}

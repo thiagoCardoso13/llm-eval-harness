@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Earths only natural satellite orbits our planet and reflects sunlight brightly tonight.",
+ "input_tokens": 40,
+ "output_tokens": 14,
+ "latency_ms": 2858
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "A new software update fixes an upside-down photo bug and introduces a battery-saving mode. Additionally, users with older phones might need to restart their devices twice to complete the installation.",
+ "input_tokens": 72,
+ "output_tokens": 37,
+ "latency_ms": 2695
+}

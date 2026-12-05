@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "European low-emission zones yield mixed results.",
+ "input_tokens": 70,
+ "output_tokens": 9,
+ "latency_ms": 6618
+}

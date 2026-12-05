@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Soft drops fall upon the ground,\nLeaving peace without a sound.",
+ "input_tokens": 39,
+ "output_tokens": 14,
+ "latency_ms": 640
+}

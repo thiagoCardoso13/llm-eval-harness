@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Low-emission zones cut pollution but hurt shops.",
+ "input_tokens": 70,
+ "output_tokens": 10,
+ "latency_ms": 2223
+}

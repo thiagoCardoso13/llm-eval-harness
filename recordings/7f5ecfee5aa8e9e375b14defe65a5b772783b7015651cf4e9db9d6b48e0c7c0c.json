@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "{\"score\": 5, \"reason\": \"The answer accurately summarizes the text in two sentences, covering all required details without adding invented facts.\"}",
+ "input_tokens": 238,
+ "output_tokens": 30,
+ "latency_ms": 19216
+}

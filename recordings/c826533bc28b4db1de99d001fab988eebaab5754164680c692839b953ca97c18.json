@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Cuenta hackeada urgente",
+ "input_tokens": 40,
+ "output_tokens": 5,
+ "latency_ms": 1008
+}

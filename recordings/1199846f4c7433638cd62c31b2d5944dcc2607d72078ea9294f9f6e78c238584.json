@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Heavy rain on Tuesday caused flooding and train delays, but emergency crews cleared the water by evening with no injuries reported. Dry weather is expected for the remainder of the week.",
+ "input_tokens": 70,
+ "output_tokens": 34,
+ "latency_ms": 662
+}

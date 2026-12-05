@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "A graceful, agile predator with soft fur, sharp claws, and glowing, watchful eyes.",
+ "input_tokens": 34,
+ "output_tokens": 18,
+ "latency_ms": 569
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Account settings",
+ "input_tokens": 32,
+ "output_tokens": 2,
+ "latency_ms": 511
+}

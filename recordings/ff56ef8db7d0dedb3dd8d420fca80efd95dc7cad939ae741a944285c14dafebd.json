@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "{\"score\": 5, \"reason\": \"The answer perfectly meets all rubric requirements, including sentence limit, finding, caveat, and avoiding causal claims.\"}",
+ "input_tokens": 285,
+ "output_tokens": 32,
+ "latency_ms": 4605
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "A five-year study of 2,000 adults found that walking at least 7,000 steps daily is linked to a lower risk of heart disease, even when accounting for age and smoking. However, the authors noted that participants who walked more might also possess unmeasured health advantages.",
+ "input_tokens": 98,
+ "output_tokens": 62,
+ "latency_ms": 2579
+}

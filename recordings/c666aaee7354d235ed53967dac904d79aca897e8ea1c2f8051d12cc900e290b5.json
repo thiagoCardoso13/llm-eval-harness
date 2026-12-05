@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To find the fifth number, follow these steps:\n\n1.  **Find the sum of all five numbers:**\n    Since the average of the five numbers is 18, the sum of the five numbers is:\n    $5 \\times 18 = 90$\n\n2.  **Find the sum of the four known numbers:**\n    The four given numbers are 10, 15, 20, and 25.\n    $10 + 15 + 20 + 25 = 70$\n\n3.  **Calculate the fifth number:**\n    Subtract the sum of the four known numbers from the total sum of all five numbers:\n    $90 - 70 = 20$\n\nThe fifth number is 20.\n\nAnswer: 20",
+ "input_tokens": 66,
+ "output_tokens": 177,
+ "latency_ms": 3541
+}

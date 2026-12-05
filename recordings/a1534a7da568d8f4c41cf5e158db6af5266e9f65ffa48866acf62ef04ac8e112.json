@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "the deep blue sea is vast and calm.",
+ "input_tokens": 43,
+ "output_tokens": 9,
+ "latency_ms": 555
+}

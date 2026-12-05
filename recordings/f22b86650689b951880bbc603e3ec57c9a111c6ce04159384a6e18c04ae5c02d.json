@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The golden beaches of Spain are perpetually bathed in warm, inviting sunshine.",
+ "input_tokens": 24,
+ "output_tokens": 14,
+ "latency_ms": 609
+}

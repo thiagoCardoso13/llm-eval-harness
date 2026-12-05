@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\n  \"category\": \"billing\",\n  \"urgency\": \"low\"\n}",
+ "input_tokens": 270,
+ "output_tokens": 20,
+ "latency_ms": 1053
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Sugerencia modo oscuro",
+ "input_tokens": 34,
+ "output_tokens": 5,
+ "latency_ms": 920
+}

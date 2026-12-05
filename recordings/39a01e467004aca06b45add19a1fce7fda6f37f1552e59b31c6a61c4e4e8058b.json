@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Researchers developed a model that outperformed grid operators in predicting weekday electricity demand but struggled with public holidays due to limited training data. The team intends to improve the model's accuracy by incorporating holiday calendars.",
+ "input_tokens": 75,
+ "output_tokens": 39,
+ "latency_ms": 1683
+}

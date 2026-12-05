@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "{\"score\": 5, \"reason\": \"The response perfectly follows all rubric criteria, accurately capturing the text in two sentences without making false overall claims.\"}",
+ "input_tokens": 237,
+ "output_tokens": 32,
+ "latency_ms": 3761
+}

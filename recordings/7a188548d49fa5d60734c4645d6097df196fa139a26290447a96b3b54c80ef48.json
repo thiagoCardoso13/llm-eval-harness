@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To calculate the total earnings for 46 hours of work, we break the hours down into regular hours and overtime hours.\n\n**Step 1: Calculate earnings for the first 40 hours.**\nThe worker is paid 15 euros per hour for the first 40 hours.\nEarnings = 40 hours × 15 euros/hour = 600 euros.\n\n**Step 2: Calculate the overtime rate.**\nThe overtime rate is 1.5 times the regular hourly rate.\nOvertime rate = 1.5 × 15 euros/hour = 22.5 euros/hour.\n\n**Step 3: Calculate the number of overtime hours.**\nThe total hours worked is 46. Since the first 40 are regular, the overtime hours are:\nOvertime hours = 46 - 40 = 6 hours.\n\n**Step 4: Calculate earnings for the overtime hours.**\nEarnings = 6 hours × 22.5 euros/hour = 135 euros.\n\n**Step 5: Calculate the total weekly earnings.**\nTotal earnings = Regular earnings + Overtime earnings\nTotal earnings = 600 euros + 135 euros = 735 euros.\n\nAnswer: 735",
+ "input_tokens": 76,
+ "output_tokens": 273,
+ "latency_ms": 1476
+}

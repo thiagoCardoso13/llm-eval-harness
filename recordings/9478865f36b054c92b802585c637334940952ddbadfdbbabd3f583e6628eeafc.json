@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Mid-century fishing village photography exhibition.",
+ "input_tokens": 71,
+ "output_tokens": 8,
+ "latency_ms": 2559
+}

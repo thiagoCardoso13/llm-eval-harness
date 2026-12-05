@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Delayed delivery",
+ "input_tokens": 39,
+ "output_tokens": 2,
+ "latency_ms": 1440
+}

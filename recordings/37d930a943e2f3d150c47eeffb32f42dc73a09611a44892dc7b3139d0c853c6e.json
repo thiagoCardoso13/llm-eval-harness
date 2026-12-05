@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "```json\n{\"score\": 1, \"reason\": \"The summary fails to mention the close vote and omits both the lost parking spaces and the opponents' consultation request.\"}\n```",
+ "input_tokens": 186,
+ "output_tokens": 39,
+ "latency_ms": 4300
+}

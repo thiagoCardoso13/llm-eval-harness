@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "A database index is a data structure that improves retrieval speed by allowing quick lookups without scanning every table row.",
+ "input_tokens": 15,
+ "output_tokens": 22,
+ "latency_ms": 31408
+}

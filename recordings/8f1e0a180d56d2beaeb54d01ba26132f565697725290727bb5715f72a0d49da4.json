@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Performance issue export slow",
+ "input_tokens": 37,
+ "output_tokens": 4,
+ "latency_ms": 705
+}

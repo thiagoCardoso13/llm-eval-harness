@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The cold wind howls through the bare trees as snow covers the frozen ground.",
+ "input_tokens": 12,
+ "output_tokens": 16,
+ "latency_ms": 674
+}

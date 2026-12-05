@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "A sleek, independent feline with sharp green eyes and soft, purring fur.",
+ "input_tokens": 34,
+ "output_tokens": 16,
+ "latency_ms": 2249
+}

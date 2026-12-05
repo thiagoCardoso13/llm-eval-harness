@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "To find the profit as a percentage of the selling price, we can follow these steps:\n\n1. **Calculate the profit amount:** \n   Profit = Selling Price - Cost Price\n   Profit = 100 euros - 80 euros = 20 euros\n\n2. **Calculate the profit as a percentage of the selling price:**\n   Percentage = (Profit / Selling Price) * 100\n   Percentage = (20 / 100) * 100 = 20%\n\nAnswer: 20",
+ "input_tokens": 62,
+ "output_tokens": 115,
+ "latency_ms": 834
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Hello, it's so wonderful to see you today, my dear friend.",
+ "input_tokens": 21,
+ "output_tokens": 16,
+ "latency_ms": 797
+}

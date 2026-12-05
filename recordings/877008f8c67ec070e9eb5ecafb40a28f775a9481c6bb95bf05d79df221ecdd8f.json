@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "PDF missing table column",
+ "input_tokens": 33,
+ "output_tokens": 4,
+ "latency_ms": 687
+}

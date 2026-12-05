@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Error API Producción",
+ "input_tokens": 44,
+ "output_tokens": 4,
+ "latency_ms": 1982
+}

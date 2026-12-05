@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To find the profit as a percentage of the selling price, follow these steps:\n\n1.  **Calculate the profit:**\n    Profit = Selling Price - Cost Price\n    Profit = 100 euros - 80 euros = 20 euros\n\n2.  **Identify the base for the percentage:**\n    The problem asks for the profit as a percentage of the **selling price**.\n    Selling Price = 100 euros\n\n3.  **Calculate the percentage:**\n    Percentage = (Profit / Selling Price) * 100\n    Percentage = (20 / 100) * 100\n\n4.  **Solve:**\n    Percentage = 0.2 * 100 = 20%\n\nAnswer: 20",
+ "input_tokens": 62,
+ "output_tokens": 165,
+ "latency_ms": 1224
+}

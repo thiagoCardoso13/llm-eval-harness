@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To calculate the future value of an investment with compound interest, we use the formula:\n**A = P(1 + r)^n**\n\nWhere:\n*   **P** = principal amount (initial investment) = 2000\n*   **r** = annual interest rate (decimal) = 0.05\n*   **n** = number of years = 3\n\n**Step 1: Set up the equation.**\nA = 2000 * (1 + 0.05)^3\nA = 2000 * (1.05)^3\n\n**Step 2: Calculate (1.05)^3.**\n1.05 * 1.05 = 1.1025\n1.1025 * 1.05 = 1.157625\n\n**Step 3: Multiply by the principal.**\nA = 2000 * 1.157625\nA = 2315.25\n\n**Step 4: Round to the nearest euro.**\n2315.25 rounded to the nearest whole number is 2315.\n\nAnswer: 2315",
+ "input_tokens": 64,
+ "output_tokens": 267,
+ "latency_ms": 2222
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Sleep is essential for maintaining optimal physical and mental health. During rest, the body repairs tissues, synthesizes proteins, and consolidates memories. Adequate sleep improves cognitive function, emotional regulation, and immune system performance. Neglecting sleep leads to decreased productivity, impaired judgment, and long-term risks to overall well-being.",
+ "input_tokens": 35,
+ "output_tokens": 64,
+ "latency_ms": 716
+}

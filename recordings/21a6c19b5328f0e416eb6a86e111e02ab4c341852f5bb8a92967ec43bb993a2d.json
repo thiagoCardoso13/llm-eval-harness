@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "To find the final price of the shirt, we will calculate the price after each discount step by step.\n\n1. **Calculate the first discount:**\n   - The initial price of the shirt is 40 euros.\n   - It is discounted by 25%.\n   - The amount of the first discount is $25\\% \\text{ of } 40 = 0.25 \\times 40 = 10$ euros.\n   - The price after the first discount is $40 - 10 = 30$ euros.\n\n2. **Calculate the second discount:**\n   - The new price is 30 euros.\n   - It is discounted by a further 10%.\n   - The amount of the second discount is $10\\% \\text{ of } 30 = 0.10 \\times 30 = 3$ euros.\n   - The final price is $30 - 3 = 27$ euros.\n\nAnswer: 27",
+ "input_tokens": 68,
+ "output_tokens": 219,
+ "latency_ms": 1061
+}

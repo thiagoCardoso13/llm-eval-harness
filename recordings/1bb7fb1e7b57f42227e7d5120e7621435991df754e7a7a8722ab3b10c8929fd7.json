@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The museum is hosting an exhibition of 120 photographs of fishing villages taken between 1950 and 1980 until 30 June. Admission is free on Sundays, and an English-language guided tour is available at noon.",
+ "input_tokens": 81,
+ "output_tokens": 52,
+ "latency_ms": 707
+}

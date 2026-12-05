@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Billing correction requested",
+ "input_tokens": 38,
+ "output_tokens": 3,
+ "latency_ms": 725
+}

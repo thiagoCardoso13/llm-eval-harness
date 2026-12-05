@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "To find the number of cows, we can set up a system of linear equations based on the information given.\n\n1. Let $C$ represent the number of chickens and $K$ represent the number of cows.\n2. We know the total number of heads is 30:\n   $$C + K = 30$$\n3. We know the total number of legs is 84. Since chickens have 2 legs and cows have 4 legs:\n   $$2C + 4K = 84$$\n\nNow, we can solve this system of equations.\nFrom the first equation, we can express $C$ in terms of $K$:\n$$C = 30 - K$$\n\nSubstitute this into the second equation:\n$$2(30 - K) + 4K = 84$$\n$$60 - 2K + 4K = 84$$\n$$60 + 2K = 84$$\n\nSubtract 60 from both sides:\n$$2K = 24$$\n\nDivide by 2:\n$$K = 12$$\n\nThus, there are 12 cows.\n\nAnswer: 12",
+ "input_tokens": 55,
+ "output_tokens": 255,
+ "latency_ms": 2483
+}

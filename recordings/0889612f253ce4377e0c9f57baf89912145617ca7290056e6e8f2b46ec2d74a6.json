@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "To find the total earnings for the week, we need to calculate the pay for the regular hours and the pay for the overtime hours separately.\n\n1. **Calculate the pay for the first 40 hours:**\n   - Regular hourly rate = 15 euros\n   - Regular hours worked = 40 hours\n   - Regular pay = $40 \\times 15 = 600$ euros\n\n2. **Calculate the overtime hourly rate:**\n   - Overtime rate = $1.5 \\times 15 = 22.5$ euros per hour\n\n3. **Calculate the number of extra (overtime) hours:**\n   - Total hours worked = 46 hours\n   - Overtime hours = $46 - 40 = 6$ hours\n\n4. **Calculate the pay for the extra hours:**\n   - Overtime pay = $6 \\times 22.5 = 135$ euros\n\n5. **Calculate the total earnings:**\n   - Total earnings = Regular pay + Overtime pay\n   - Total earnings = $600 + 135 = 735$ euros\n\nAnswer: 735",
+ "input_tokens": 76,
+ "output_tokens": 252,
+ "latency_ms": 2187
+}

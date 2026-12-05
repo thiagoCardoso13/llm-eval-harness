@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The Moon is a natural satellite that orbits our planet every month tonight.",
+ "input_tokens": 40,
+ "output_tokens": 14,
+ "latency_ms": 629
+}

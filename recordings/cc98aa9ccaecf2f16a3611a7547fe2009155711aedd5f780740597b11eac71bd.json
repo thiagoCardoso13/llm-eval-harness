@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "New update fixes photo bug and saves battery.",
+ "input_tokens": 62,
+ "output_tokens": 9,
+ "latency_ms": 1920
+}

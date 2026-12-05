@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "To find the total amount of money after 3 years with compound interest, we use the compound interest formula:\n\n$$A = P(1 + r)^t$$\n\nWhere:\n- $P$ is the principal amount (initial investment) = 2000 euros\n- $r$ is the annual interest rate = 5% = 0.05\n- $t$ is the number of years = 3\n\nStep 1: Calculate the growth factor for one year.\n$1 + r = 1 + 0.05 = 1.05$\n\nStep 2: Raise the growth factor to the power of the number of years (3).\n$1.05^3 = 1.157625$\n\nStep 3: Multiply the initial investment by this result.\n$A = 2000 \\times 1.157625 = 2315.25$\n\nStep 4: Round to the nearest euro.\n2315.25 rounded to the nearest euro is 2315.\n\nAnswer: 2315",
+ "input_tokens": 64,
+ "output_tokens": 245,
+ "latency_ms": 1083
+}

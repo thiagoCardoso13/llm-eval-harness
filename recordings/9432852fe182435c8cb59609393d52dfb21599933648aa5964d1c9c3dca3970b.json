@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "20",
+ "input_tokens": 50,
+ "output_tokens": 2,
+ "latency_ms": 860
+}

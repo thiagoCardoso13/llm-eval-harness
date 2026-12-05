@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Sleep is essential for both physical and mental well-being. It allows the body to repair tissues, strengthens the immune system, and consolidates memories. Without adequate rest, cognitive function declines, mood swings increase, and long-term health risks rise significantly.",
+ "input_tokens": 14,
+ "output_tokens": 51,
+ "latency_ms": 713
+}

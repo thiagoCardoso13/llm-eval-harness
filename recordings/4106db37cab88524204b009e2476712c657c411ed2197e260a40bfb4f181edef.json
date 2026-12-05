@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"title\": \"10 Essential Tips for a Thriving Home Garden\",\n  \"tags\": [\"gardening\", \"home improvement\", \"sustainability\", \"organic gardening\", \"plants\"]\n}",
+ "input_tokens": 27,
+ "output_tokens": 44,
+ "latency_ms": 626
+}

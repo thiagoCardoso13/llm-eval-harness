@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Walking 7,000 steps daily lowers heart disease risk.",
+ "input_tokens": 88,
+ "output_tokens": 14,
+ "latency_ms": 1629
+}

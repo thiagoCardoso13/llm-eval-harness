@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The library remains a quiet sanctuary for those seeking knowledge. Rows of towering shelves hold countless stories waiting to be discovered.",
+ "input_tokens": 41,
+ "output_tokens": 23,
+ "latency_ms": 813
+}

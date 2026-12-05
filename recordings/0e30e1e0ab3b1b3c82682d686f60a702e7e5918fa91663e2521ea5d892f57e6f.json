@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\n  \"title\": \"10 Essential Tips for a Thriving Garden This Spring\",\n  \"tags\": [\"gardening\", \"spring\", \"plants\", \"home and garden\", \"diy\"]\n}",
+ "input_tokens": 48,
+ "output_tokens": 44,
+ "latency_ms": 705
+}

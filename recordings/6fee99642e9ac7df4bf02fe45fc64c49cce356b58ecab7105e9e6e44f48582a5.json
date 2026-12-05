@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\n  \"colors\": [\n    \"red\",\n    \"green\",\n    \"blue\"\n  ]\n}",
+ "input_tokens": 46,
+ "output_tokens": 27,
+ "latency_ms": 715
+}

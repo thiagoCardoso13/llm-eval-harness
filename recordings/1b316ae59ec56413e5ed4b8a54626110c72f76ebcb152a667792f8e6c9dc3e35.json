@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Cobro excesivo",
+ "input_tokens": 47,
+ "output_tokens": 4,
+ "latency_ms": 1148
+}

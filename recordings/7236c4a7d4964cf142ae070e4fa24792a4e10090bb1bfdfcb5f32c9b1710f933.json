@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "{\"score\": 4, \"reason\": \"The summary is two sentences and faithful to the text,",
+ "input_tokens": 239,
+ "output_tokens": 21,
+ "latency_ms": 10342
+}

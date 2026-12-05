@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To solve this problem, we can follow these steps:\n\n1.  **Identify the variables:** Let $x$ be the total capacity of the water tank in litres.\n2.  **Translate the problem into an equation:**\n    *   Initially, the tank is 40% full, which is $0.40x$.\n    *   After adding 90 litres, the tank becomes 70% full, which is $0.70x$.\n    *   The equation representing this change is:\n        $0.40x + 90 = 0.70x$\n3.  **Solve for $x$:**\n    *   Subtract $0.40x$ from both sides of the equation:\n        $90 = 0.70x - 0.40x$\n    *   Simplify the right side:\n        $90 = 0.30x$\n    *   Divide both sides by 0.30 to isolate $x$:\n        $x = \\frac{90}{0.30}$\n    *   Calculate the value:\n        $x = \\frac{900}{3} = 300$\n\nThe full tank holds 300 litres.\n\nAnswer: 300",
+ "input_tokens": 63,
+ "output_tokens": 283,
+ "latency_ms": 1270
+}

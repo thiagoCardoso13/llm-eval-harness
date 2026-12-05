@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "To find the amount of flour needed for 10 people, we can follow these steps:\n\n1. **Find the amount of flour needed for 1 person:**\n   Divide the total amount of flour by the number of people it serves.\n   $250\\text{ g} \\div 4\\text{ people} = 62.5\\text{ g per person}$\n\n2. **Calculate the amount of flour needed for 10 people:**\n   Multiply the amount needed for 1 person by 10.\n   $62.5\\text{ g} \\times 10 = 625\\text{ g}$\n\nAnswer: 625",
+ "input_tokens": 56,
+ "output_tokens": 148,
+ "latency_ms": 2636
+}

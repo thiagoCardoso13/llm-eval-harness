@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "- Practice coding every day\n- Build small projects from scratch\n- Read and debug other people's code",
+ "input_tokens": 45,
+ "output_tokens": 22,
+ "latency_ms": 600
+}

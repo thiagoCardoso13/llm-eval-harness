@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "{\"score\": 3, \"reason\": \"The answer mentions the flooding and delays but fails to include that no injuries were reported or that dry weather is expected.\"}",
+ "input_tokens": 179,
+ "output_tokens": 34,
+ "latency_ms": 3785
+}

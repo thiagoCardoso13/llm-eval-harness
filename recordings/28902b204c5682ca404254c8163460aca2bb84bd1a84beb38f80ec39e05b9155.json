@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "European cities are implementing low-emission zones, which have successfully reduced nitrogen dioxide levels in Madrid while simultaneously causing a decline in weekday foot traffic for local shops. The city council plans to use second-year traffic data to determine whether to adjust these restrictions.",
+ "input_tokens": 80,
+ "output_tokens": 50,
+ "latency_ms": 708
+}

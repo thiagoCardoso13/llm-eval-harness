@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Feature request mobile dark mode",
+ "input_tokens": 35,
+ "output_tokens": 5,
+ "latency_ms": 3037
+}

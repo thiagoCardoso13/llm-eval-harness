@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "the fast train travels across the country on steel tracks",
+ "input_tokens": 23,
+ "output_tokens": 10,
+ "latency_ms": 506
+}

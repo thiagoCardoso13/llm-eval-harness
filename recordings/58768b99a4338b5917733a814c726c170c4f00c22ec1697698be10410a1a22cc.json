@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "The museum's new exhibition features 120 photographs of fishing villages taken from 1950 to 1980 and runs until 30 June, with free Sunday admission and a daily English guided tour at noon.",
+ "input_tokens": 81,
+ "output_tokens": 49,
+ "latency_ms": 2763
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Requesting euro invoice",
+ "input_tokens": 35,
+ "output_tokens": 4,
+ "latency_ms": 842
+}

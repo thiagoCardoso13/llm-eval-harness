@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Council approves controversial river bike lane.",
+ "input_tokens": 62,
+ "output_tokens": 7,
+ "latency_ms": 2659
+}

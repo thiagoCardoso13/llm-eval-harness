@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Soft whispers falling from the heavy sky,\nTo wash the dusty world before they die.",
+ "input_tokens": 18,
+ "output_tokens": 18,
+ "latency_ms": 2174
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To solve the problem, we can follow these steps:\n\n1.  **Identify the given information:**\n    *   The total distance between the two cyclists is 90 km.\n    *   Cyclist 1's speed is 18 km/h.\n    *   Cyclist 2's speed is 12 km/h.\n\n2.  **Determine the relative speed:**\n    *   Since the cyclists are moving towards each other, their relative speed is the sum of their individual speeds.\n    *   Relative speed = 18 km/h + 12 km/h = 30 km/h.\n\n3.  **Calculate the time taken to meet:**\n    *   The formula for time is: Time = Distance / Speed.\n    *   Time = 90 km / 30 km/h.\n    *   Time = 3 hours.\n\nThe cyclists will meet after 3 hours.\n\nAnswer: 3",
+ "input_tokens": 67,
+ "output_tokens": 209,
+ "latency_ms": 1303
+}

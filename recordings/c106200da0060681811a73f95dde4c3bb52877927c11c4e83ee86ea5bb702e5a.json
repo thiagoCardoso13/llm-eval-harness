@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "```json\n{\n  \"category\": \"feedback\",\n  \"urgency\": \"low\"\n}\n```",
+ "input_tokens": 64,
+ "output_tokens": 25,
+ "latency_ms": 7720
+}

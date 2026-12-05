@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\n  \"city\": \"Tokyo\",\n  \"country\": \"Japan\",\n  \"population\": 13960000\n}",
+ "input_tokens": 27,
+ "output_tokens": 33,
+ "latency_ms": 7362
+}

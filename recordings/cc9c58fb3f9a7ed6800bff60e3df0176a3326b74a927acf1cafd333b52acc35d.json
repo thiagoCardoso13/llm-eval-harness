@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "A startup secured 4 million euros from regional funds and a restaurant group to expand its reusable food container delivery service to three new cities. Although not yet profitable, the company's founder expects to break even by 2028.",
+ "input_tokens": 78,
+ "output_tokens": 48,
+ "latency_ms": 1715
+}

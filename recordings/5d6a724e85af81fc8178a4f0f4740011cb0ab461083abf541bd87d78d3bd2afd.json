@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The clouds dissolve in soft and silver gray,\nTo wash the dust of weary worlds away.",
+ "input_tokens": 18,
+ "output_tokens": 19,
+ "latency_ms": 604
+}

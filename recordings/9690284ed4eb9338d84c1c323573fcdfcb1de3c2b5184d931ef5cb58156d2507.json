@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "trains carry people and cargo across the country on steel tracks",
+ "input_tokens": 44,
+ "output_tokens": 12,
+ "latency_ms": 444
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The horizon ignites in a brilliant gradient of amber and violet as the sun crests the edge of the world.",
+ "input_tokens": 36,
+ "output_tokens": 23,
+ "latency_ms": 602
+}

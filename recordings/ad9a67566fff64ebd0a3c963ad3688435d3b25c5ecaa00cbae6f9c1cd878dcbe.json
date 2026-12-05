@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Snow gently blankets the sleeping forest on a freezing night.",
+ "input_tokens": 33,
+ "output_tokens": 11,
+ "latency_ms": 964
+}

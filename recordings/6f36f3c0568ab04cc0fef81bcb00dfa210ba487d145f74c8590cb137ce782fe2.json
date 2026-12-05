@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "{\"score\": 5, \"reason\": \"The answer perfectly meets all criteria, including length, key details, and factual accuracy.\"}",
+ "input_tokens": 247,
+ "output_tokens": 28,
+ "latency_ms": 3260
+}

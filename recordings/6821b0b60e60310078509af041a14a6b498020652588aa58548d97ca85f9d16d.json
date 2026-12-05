@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Reclamo paquete retrasado",
+ "input_tokens": 37,
+ "output_tokens": 6,
+ "latency_ms": 586
+}

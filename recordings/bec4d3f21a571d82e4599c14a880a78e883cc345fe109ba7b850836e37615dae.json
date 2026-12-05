@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To solve this problem, we can use a system of linear equations.\n\n**Step 1: Define the variables.**\nLet $x$ be the number of chickens.\nLet $y$ be the number of cows.\n\n**Step 2: Set up the equations based on the information provided.**\n*   Each animal has one head, and there are 30 heads in total:\n    $x + y = 30$  (Equation 1)\n*   Chickens have 2 legs and cows have 4 legs, and there are 84 legs in total:\n    $2x + 4y = 84$ (Equation 2)\n\n**Step 3: Solve the system of equations.**\nFrom Equation 1, we can express $x$ in terms of $y$:\n$x = 30 - y$\n\nSubstitute this expression for $x$ into Equation 2:\n$2(30 - y) + 4y = 84$\n$60 - 2y + 4y = 84$\n$60 + 2y = 84$\n\nSubtract 60 from both sides:\n$2y = 84 - 60$\n$2y = 24$\n\nDivide by 2:\n$y = 12$\n\n**Step 4: Verify the result.**\nIf there are 12 cows, then there are $30 - 12 = 18$ chickens.\nCheck the legs:\n12 cows × 4 legs = 48 legs\n18 chickens × 2 legs = 36 legs\n48 + 36 = 84 legs.\nThe numbers match the problem description.\n\nAnswer: 12",
+ "input_tokens": 55,
+ "output_tokens": 383,
+ "latency_ms": 1884
+}

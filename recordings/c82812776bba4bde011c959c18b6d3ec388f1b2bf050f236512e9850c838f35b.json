@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "To solve the problem, let's define the variables based on the information provided:\n\n1.  **Define the variables:**\n    *   Let $S$ be the sister's current age.\n    *   Let $M$ be Marco's current age.\n\n2.  **Set up the equations based on the problem statement:**\n    *   \"Marco is 3 times as old as his sister\":\n        $M = 3S$\n    *   \"In 6 years, the sum of their ages will be 52\":\n        In 6 years, Marco's age will be $M + 6$ and the sister's age will be $S + 6$.\n        $(M + 6) + (S + 6) = 52$\n\n3.  **Simplify the second equation:**\n    *   $M + S + 12 = 52$\n    *   $M + S = 40$\n\n4.  **Substitute the first equation ($M = 3S$) into the simplified second equation:**\n    *   $3S + S = 40$\n    *   $4S = 40$\n    *   $S = 10$\n\n5.  **Find Marco's age ($M$):**\n    *   $M = 3S$\n    *   $M = 3(10)$\n    *   $M = 30$\n\n6.  **Check the work:**\n    *   Current ages: Marco is 30, sister is 10. (30 is 3 times 10).\n    *   In 6 years: Marco will be 36, sister will be 16.\n    *   Sum in 6 years: $36 + 16 = 52$.\n    *   The conditions are satisfied.\n\nAnswer: 30",
+ "input_tokens": 62,
+ "output_tokens": 419,
+ "latency_ms": 1420
+}

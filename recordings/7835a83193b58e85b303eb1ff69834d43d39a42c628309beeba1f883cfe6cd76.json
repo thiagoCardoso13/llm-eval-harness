@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Account hacked email changed",
+ "input_tokens": 39,
+ "output_tokens": 4,
+ "latency_ms": 892
+}

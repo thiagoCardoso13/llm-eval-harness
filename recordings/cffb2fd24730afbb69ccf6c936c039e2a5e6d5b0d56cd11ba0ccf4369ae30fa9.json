@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "- Exercise improves cardiovascular health by strengthening the heart and lowering blood pressure.\n- Physical activity boosts mental health by releasing endorphins that reduce stress and anxiety.",
+ "input_tokens": 20,
+ "output_tokens": 31,
+ "latency_ms": 1489
+}

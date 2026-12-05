@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Company trials four-day work week.",
+ "input_tokens": 68,
+ "output_tokens": 8,
+ "latency_ms": 589
+}

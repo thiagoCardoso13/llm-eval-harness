@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "A graceful, independent hunter with soft fur, sharp claws, and a rhythmic, soothing purr.",
+ "input_tokens": 13,
+ "output_tokens": 20,
+ "latency_ms": 1469
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "- It improves cardiovascular health.\n- It helps maintain a healthy weight.",
+ "input_tokens": 41,
+ "output_tokens": 15,
+ "latency_ms": 15026
+}

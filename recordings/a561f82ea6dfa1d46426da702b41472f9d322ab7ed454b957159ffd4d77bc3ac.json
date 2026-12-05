@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "The library remained perfectly quiet as visitors focused on their studies. Rows of towering shelves were packed with countless books waiting to be discovered.",
+ "input_tokens": 20,
+ "output_tokens": 26,
+ "latency_ms": 470
+}

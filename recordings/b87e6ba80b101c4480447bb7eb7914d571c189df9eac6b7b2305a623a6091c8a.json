@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\n  \"title\": \"10 Essential Tips for a Thriving Organic Garden\",\n  \"tags\": [\"gardening\", \"organic gardening\", \"plants\", \"home and garden\", \"sustainability\"]\n}",
+ "input_tokens": 27,
+ "output_tokens": 45,
+ "latency_ms": 597
+}

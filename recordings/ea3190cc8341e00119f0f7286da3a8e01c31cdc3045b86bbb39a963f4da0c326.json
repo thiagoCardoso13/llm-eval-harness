@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "```json\n{\"score\": 3, \"reason\": \"The answer describes the exhibition content but fails",
+ "input_tokens": 214,
+ "output_tokens": 21,
+ "latency_ms": 4401
+}

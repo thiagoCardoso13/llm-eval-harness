@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "Heavy rain on Tuesday caused flooding in two underpasses and delayed trains for three hours, but crews pumped out the water by evening with no injuries reported. The weather service forecasts dry conditions for the remainder of the week.",
+ "input_tokens": 70,
+ "output_tokens": 43,
+ "latency_ms": 598
+}

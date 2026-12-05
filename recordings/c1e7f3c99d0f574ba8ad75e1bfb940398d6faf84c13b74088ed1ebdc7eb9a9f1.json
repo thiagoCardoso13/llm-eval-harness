@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "- Apple\n- Banana\n- Orange",
+ "input_tokens": 40,
+ "output_tokens": 8,
+ "latency_ms": 752
+}

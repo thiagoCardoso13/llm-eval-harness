@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "```json\n{\"score\": 3, \"reason\": \"The answer mentions the battery-saving mode but fails to specifically mention the fix for upside-down photos, using the generic term 'bugs' instead.\"}\n```",
+ "input_tokens": 184,
+ "output_tokens": 46,
+ "latency_ms": 2764
+}

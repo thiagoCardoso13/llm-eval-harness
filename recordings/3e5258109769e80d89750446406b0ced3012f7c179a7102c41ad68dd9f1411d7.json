@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "AI model beats grid forecasts, excluding holidays.",
+ "input_tokens": 65,
+ "output_tokens": 9,
+ "latency_ms": 92724
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "COFFEE IS A DELICIOUS BEVERAGE THAT PROVIDES A MUCH NEEDED ENERGY BOOST.",
+ "input_tokens": 35,
+ "output_tokens": 20,
+ "latency_ms": 600
+}

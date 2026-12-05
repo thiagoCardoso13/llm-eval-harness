@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Missing package",
+ "input_tokens": 35,
+ "output_tokens": 2,
+ "latency_ms": 2466
+}

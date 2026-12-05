@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "text": "Free fishing village photo exhibition until June.",
+ "input_tokens": 71,
+ "output_tokens": 8,
+ "latency_ms": 7178
+}

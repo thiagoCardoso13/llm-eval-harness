@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "```json\n{\"score\": 5, \"reason\": \"The answer perfectly adheres to the rubric, providing a faithful two-sentence summary containing all required points.\"}\n```",
+ "input_tokens": 253,
+ "output_tokens": 36,
+ "latency_ms": 3895
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "text": "{\"score\": 1, \"reason\": \"The answer fails to state the required caveat and incorrectly claims",
+ "input_tokens": 227,
+ "output_tokens": 21,
+ "latency_ms": 74344
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "text": "The library is a quiet space for readers seeking concentration. Countless wooden shelves hold books from every genre.",
+ "input_tokens": 41,
+ "output_tokens": 21,
+ "latency_ms": 2015
+}
