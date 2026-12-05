@@ -1,0 +1,3 @@
+Solve the problem. Think step by step, then finish with a line "Answer: <number>" containing only the number.
+
+Problem: {{question}}

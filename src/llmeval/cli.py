@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -15,6 +16,21 @@ from .report import render_report
 from .runner import run_suite
 from .store import Store
 from .suite import SuiteError, load_suite, prompt_hash
+
+
+def load_dotenv(path: str | Path = ".env") -> None:
+    """Read KEY=value lines from a local .env into the environment (never overrides a set variable)."""
+    f = Path(path)
+    if not f.exists():
+        return
+    for line in f.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, _, v = line.partition("=")
+        v = v.strip().strip("'\"")
+        if v:
+            os.environ.setdefault(k.strip(), v)
 
 
 def _params(items: list[str]) -> dict:
@@ -176,6 +192,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    load_dotenv()
     args = build_parser().parse_args(argv)
     try:
         return args.fn(args)

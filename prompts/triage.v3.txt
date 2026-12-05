@@ -1,0 +1,3 @@
+Sort this message. Reply in as few words as possible, no JSON, no punctuation.
+
+{{message}}

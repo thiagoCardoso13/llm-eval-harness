@@ -1,0 +1,3 @@
+Follow the instruction exactly. Reply with the requested text only, no preamble and no commentary.
+
+Instruction: {{task}}

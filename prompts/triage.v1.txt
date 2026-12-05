@@ -1,0 +1,8 @@
+Classify this customer support message.
+
+Categories: billing, account, technical, shipping, feedback.
+Urgency: low, medium, high.
+
+Message: {{message}}
+
+Answer with a JSON object with the keys "category" and "urgency".

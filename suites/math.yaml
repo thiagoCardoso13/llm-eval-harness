@@ -1,0 +1,171 @@
+name: math
+description: Arithmetic word problems with one numeric answer.
+scorer:
+  type: numeric
+  tolerance: 0.05
+cases:
+- id: m01
+  vars:
+    question: A bakery sells muffins at 3 euros each. Ana buys 7 muffins and pays with a 50 euro note. How many
+      euros of change does she get?
+  expect: 29
+  tags:
+  - easy
+- id: m02
+  vars:
+    question: A train leaves at 08:15 and arrives at 11:40 the same morning. How many minutes does the trip take?
+  expect: 205
+  tags:
+  - easy
+- id: m03
+  vars:
+    question: A notebook costs 4.50 euros. How much do 12 notebooks cost, in euros?
+  expect: 54
+  tags:
+  - easy
+- id: m04
+  vars:
+    question: There are 156 students and each bus holds 40. What is the minimum number of buses needed?
+  expect: 4
+  tags:
+  - easy
+- id: m05
+  vars:
+    question: A recipe needs 250 g of flour for 4 people. How many grams are needed for 10 people?
+  expect: 625
+  tags:
+  - easy
+- id: m06
+  vars:
+    question: Marco is 3 times as old as his sister. In 6 years the sum of their ages will be 52. How old is Marco
+      now?
+  expect: 30
+  tags:
+  - medium
+- id: m07
+  vars:
+    question: A shirt costs 40 euros. It is discounted by 25%, and then the new price is discounted by a further
+      10%. What is the final price in euros?
+  expect: 27
+  tags:
+  - medium
+- id: m08
+  vars:
+    question: A car uses 6.5 litres of fuel per 100 km. Fuel costs 1.60 euros per litre. How many euros does a 380
+      km trip cost?
+  expect: 39.52
+  tags:
+  - medium
+- id: m09
+  vars:
+    question: Three pipes fill a tank. Pipe A alone takes 6 hours, pipe B alone takes 3 hours. How many minutes
+      do A and B take together?
+  expect: 120
+  tags:
+  - medium
+- id: m10
+  vars:
+    question: The average of five numbers is 18. Four of them are 10, 15, 20 and 25. What is the fifth number?
+  expect: 20
+  tags:
+  - medium
+- id: m11
+  vars:
+    question: A rectangle has a perimeter of 54 cm and its length is twice its width. What is its area in square
+      cm?
+  expect: 162
+  tags:
+  - medium
+- id: m12
+  vars:
+    question: A phone plan costs 12 euros per month plus 0.05 euros per minute. Laura paid 21.50 euros in one month.
+      How many minutes did she talk?
+  expect: 190
+  tags:
+  - medium
+- id: m13
+  vars:
+    question: A population of bacteria doubles every 3 hours. It starts at 500. How many bacteria are there after
+      12 hours?
+  expect: 8000
+  tags:
+  - medium
+- id: m14
+  vars:
+    question: You invest 2000 euros at 5% compound interest per year. How many euros do you have after 3 years,
+      rounded to the nearest euro?
+  expect: 2315
+  tags:
+  - medium
+- id: m15
+  vars:
+    question: Two cyclists start 90 km apart and ride towards each other, at 18 km/h and 12 km/h. After how many
+      hours do they meet?
+  expect: 3
+  tags:
+  - medium
+- id: m16
+  vars:
+    question: How many different 3-letter codes can be made from the letters A, B, C, D, E if no letter can repeat?
+  expect: 60
+  tags:
+  - medium
+- id: m17
+  vars:
+    question: A bag has 4 red and 6 blue marbles. Two are drawn without replacement. What is the probability, as
+      a percentage, that both are red?
+  expect: 13.33
+  tags:
+  - hard
+- id: m18
+  vars:
+    question: A shop buys an item for 80 euros and sells it for 100 euros. What is the profit as a percentage of
+      the selling price?
+  expect: 20
+  tags:
+  - easy
+- id: m19
+  vars:
+    question: Sum of the integers from 1 to 100 that are divisible by 7.
+  expect: 735
+  tags:
+  - hard
+- id: m20
+  vars:
+    question: A water tank is 40% full. After adding 90 litres it is 70% full. How many litres does the full tank
+      hold?
+  expect: 300
+  tags:
+  - hard
+- id: m21
+  vars:
+    question: A worker is paid 15 euros per hour for the first 40 hours of a week and 1.5 times that for each extra
+      hour. How many euros are earned in a week with 46 hours?
+  expect: 735
+  tags:
+  - medium
+- id: m22
+  vars:
+    question: The sum of three consecutive even numbers is 138. What is the largest of them?
+  expect: 48
+  tags:
+  - medium
+- id: m23
+  vars:
+    question: A clock gains 4 minutes every hour. It is set right at noon. What time does it show, in minutes after
+      noon, when the true time is 6 hours after noon?
+  expect: 384
+  tags:
+  - medium
+- id: m24
+  vars:
+    question: A farmer has chickens and cows, 30 heads and 84 legs in total. How many cows are there?
+  expect: 12
+  tags:
+  - hard
+- id: m25
+  vars:
+    question: In a class of 32 students, 18 play football, 14 play basketball and 6 play both. How many play neither?
+  expect: 6
+  tags:
+  - hard

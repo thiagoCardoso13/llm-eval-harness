@@ -1,0 +1,337 @@
+name: triage
+description: Classify customer messages (English and Spanish) into a category and an urgency, as JSON.
+scorer: json_fields
+cases:
+- id: t01
+  vars:
+    message: I was charged twice for my March subscription. Please refund one of the payments.
+  expect:
+    category: billing
+    urgency: medium
+  tags:
+  - en
+  - billing
+- id: t02
+  vars:
+    message: My invoice shows the wrong company name. Could you reissue it when you have time?
+  expect:
+    category: billing
+    urgency: low
+  tags:
+  - en
+  - billing
+- id: t03
+  vars:
+    message: Someone logged into my account from another country and changed my email. I cannot get in!
+  expect:
+    category: account
+    urgency: high
+  tags:
+  - en
+  - account
+  - critical
+- id: t04
+  vars:
+    message: How do I change the profile picture on my account?
+  expect:
+    category: account
+    urgency: low
+  tags:
+  - en
+  - account
+- id: t05
+  vars:
+    message: The app crashes every time I open the checkout page. Our store cannot take any orders right
+      now.
+  expect:
+    category: technical
+    urgency: high
+  tags:
+  - en
+  - technical
+  - critical
+- id: t06
+  vars:
+    message: The export button seems slower than last week, about 10 seconds now.
+  expect:
+    category: technical
+    urgency: low
+  tags:
+  - en
+  - technical
+- id: t07
+  vars:
+    message: My package was supposed to arrive on Monday and the tracking has not moved for five days.
+  expect:
+    category: shipping
+    urgency: medium
+  tags:
+  - en
+  - shipping
+- id: t08
+  vars:
+    message: I need the parcel before Friday for my daughter's wedding, and it is still in the warehouse.
+  expect:
+    category: shipping
+    urgency: high
+  tags:
+  - en
+  - shipping
+- id: t09
+  vars:
+    message: Just wanted to say the new dashboard is great. The team loves it.
+  expect:
+    category: feedback
+    urgency: low
+  tags:
+  - en
+  - feedback
+- id: t10
+  vars:
+    message: It would be nice to have a dark mode in the mobile app.
+  expect:
+    category: feedback
+    urgency: low
+  tags:
+  - en
+  - feedback
+- id: t11
+  vars:
+    message: I forgot my password and the reset email never arrives.
+  expect:
+    category: account
+    urgency: medium
+  tags:
+  - en
+  - account
+- id: t12
+  vars:
+    message: Your API returns 500 errors on every request since this morning. Our production is down.
+  expect:
+    category: technical
+    urgency: high
+  tags:
+  - en
+  - technical
+  - critical
+- id: t13
+  vars:
+    message: Can I get an invoice in euros instead of dollars for next month?
+  expect:
+    category: billing
+    urgency: low
+  tags:
+  - en
+  - billing
+- id: t14
+  vars:
+    message: I was charged 900 euros but my plan costs 90. My bank account is now overdrawn.
+  expect:
+    category: billing
+    urgency: high
+  tags:
+  - en
+  - billing
+- id: t15
+  vars:
+    message: The delivery guy left my package at the wrong address, but the neighbour brought it over.
+      All fine now, thanks.
+  expect:
+    category: shipping
+    urgency: low
+  tags:
+  - en
+  - shipping
+- id: t16
+  vars:
+    message: Please delete my account and all my data, I am moving to another service.
+  expect:
+    category: account
+    urgency: medium
+  tags:
+  - en
+  - account
+- id: t17
+  vars:
+    message: The PDF report is missing the last column of the table.
+  expect:
+    category: technical
+    urgency: medium
+  tags:
+  - en
+  - technical
+- id: t18
+  vars:
+    message: Your support agent Marta was very helpful yesterday, thank you.
+  expect:
+    category: feedback
+    urgency: low
+  tags:
+  - en
+  - feedback
+- id: t19
+  vars:
+    message: My card was declined at renewal but I still have an active plan. What happens next?
+  expect:
+    category: billing
+    urgency: medium
+  tags:
+  - en
+  - billing
+- id: t20
+  vars:
+    message: The tracking page says delivered, but I am home and nothing arrived.
+  expect:
+    category: shipping
+    urgency: medium
+  tags:
+  - en
+  - shipping
+- id: t21
+  vars:
+    message: Me cobraron dos veces la suscripción de marzo. Quiero que me devuelvan uno de los pagos.
+  expect:
+    category: billing
+    urgency: medium
+  tags:
+  - es
+  - billing
+- id: t22
+  vars:
+    message: La factura sale con el nombre de empresa equivocado. ¿Pueden emitirla de nuevo cuando puedan?
+  expect:
+    category: billing
+    urgency: low
+  tags:
+  - es
+  - billing
+- id: t23
+  vars:
+    message: Alguien entró en mi cuenta desde otro país y cambió mi correo. ¡No puedo acceder!
+  expect:
+    category: account
+    urgency: high
+  tags:
+  - es
+  - account
+  - critical
+- id: t24
+  vars:
+    message: ¿Cómo cambio la foto de perfil de mi cuenta?
+  expect:
+    category: account
+    urgency: low
+  tags:
+  - es
+  - account
+- id: t25
+  vars:
+    message: La aplicación se cierra sola al abrir la pantalla de pago. No podemos vender nada ahora mismo.
+  expect:
+    category: technical
+    urgency: high
+  tags:
+  - es
+  - technical
+  - critical
+- id: t26
+  vars:
+    message: El botón de exportar va un poco más lento que la semana pasada.
+  expect:
+    category: technical
+    urgency: low
+  tags:
+  - es
+  - technical
+- id: t27
+  vars:
+    message: Mi paquete tenía que llegar el lunes y el seguimiento lleva cinco días sin cambiar.
+  expect:
+    category: shipping
+    urgency: medium
+  tags:
+  - es
+  - shipping
+- id: t28
+  vars:
+    message: Necesito el paquete antes del viernes para una boda y sigue en el almacén.
+  expect:
+    category: shipping
+    urgency: high
+  tags:
+  - es
+  - shipping
+- id: t29
+  vars:
+    message: Solo quería decir que el nuevo panel es genial. Al equipo le encanta.
+  expect:
+    category: feedback
+    urgency: low
+  tags:
+  - es
+  - feedback
+- id: t30
+  vars:
+    message: Estaría bien que la app móvil tuviera modo oscuro.
+  expect:
+    category: feedback
+    urgency: low
+  tags:
+  - es
+  - feedback
+- id: t31
+  vars:
+    message: Olvidé mi contraseña y el correo para restablecerla no llega.
+  expect:
+    category: account
+    urgency: medium
+  tags:
+  - es
+  - account
+- id: t32
+  vars:
+    message: Vuestra API devuelve error 500 en todas las peticiones desde esta mañana. Producción está
+      caída.
+  expect:
+    category: technical
+    urgency: high
+  tags:
+  - es
+  - technical
+  - critical
+- id: t33
+  vars:
+    message: Me han cobrado 900 euros y mi plan cuesta 90. Mi cuenta bancaria está en números rojos.
+  expect:
+    category: billing
+    urgency: high
+  tags:
+  - es
+  - billing
+- id: t34
+  vars:
+    message: Por favor, borren mi cuenta y todos mis datos, me paso a otro servicio.
+  expect:
+    category: account
+    urgency: medium
+  tags:
+  - es
+  - account
+- id: t35
+  vars:
+    message: El informe en PDF no muestra la última columna de la tabla.
+  expect:
+    category: technical
+    urgency: medium
+  tags:
+  - es
+  - technical
+- id: t36
+  vars:
+    message: Mi tarjeta fue rechazada en la renovación pero mi plan sigue activo. ¿Qué pasa ahora?
+  expect:
+    category: billing
+    urgency: medium
+  tags:
+  - es
+  - billing

@@ -1,0 +1,223 @@
+name: instructions
+description: Follow instructions whose constraints (length, case, keywords, format, JSON) are verified by code.
+scorer: constraints
+cases:
+- id: i01
+  vars:
+    task: Write a one-sentence description of the Moon. Use exactly 12 words.
+  expect:
+  - check: exact_words
+    value: 12
+  tags:
+  - length
+- id: i02
+  vars:
+    task: Describe a cat in at most 15 words.
+  expect:
+  - check: max_words
+    value: 15
+  tags:
+  - length
+- id: i03
+  vars:
+    task: Write at least 40 words about why sleep matters.
+  expect:
+  - check: min_words
+    value: 40
+  tags:
+  - length
+- id: i04
+  vars:
+    task: Write a short sentence about the sea, all in lowercase letters, with no capital letters at all.
+  expect:
+  - check: lowercase
+  tags:
+  - format
+- id: i05
+  vars:
+    task: WRITE A SENTENCE ABOUT COFFEE USING ONLY CAPITAL LETTERS.
+  expect:
+  - check: uppercase
+  tags:
+  - format
+- id: i06
+  vars:
+    task: Give three tips for learning to code as a bulleted list, using '-' for each bullet and nothing else.
+  expect:
+  - check: bullets
+    value: 3
+  tags:
+  - format
+- id: i07
+  vars:
+    task: Give exactly two reasons to exercise, as a bulleted list using '-' for each bullet.
+  expect:
+  - check: bullets
+    value: 2
+  tags:
+  - format
+- id: i08
+  vars:
+    task: Write a sentence about Spain that contains the word 'sunshine' and does not contain the word 'rain'.
+  expect:
+  - check: contains
+    value: sunshine
+  - check: not_contains
+    value: rain
+  tags:
+  - keywords
+- id: i09
+  vars:
+    task: Write two sentences about a library. Include the words 'quiet' and 'shelves'.
+  expect:
+  - check: contains
+    value: quiet
+  - check: contains
+    value: shelves
+  tags:
+  - keywords
+- id: i10
+  vars:
+    task: Describe a sunrise in one sentence without using the word 'beautiful'.
+  expect:
+  - check: not_contains
+    value: beautiful
+  tags:
+  - keywords
+- id: i11
+  vars:
+    task: Return a JSON object with the keys "name" and "age" for a fictional person. Output only the JSON.
+  expect:
+  - check: valid_json
+  - check: json_keys
+    value:
+    - name
+    - age
+  tags:
+  - json
+- id: i12
+  vars:
+    task: Return a JSON object with the keys "city", "country" and "population" for any city. Output only JSON.
+  expect:
+  - check: valid_json
+  - check: json_keys
+    value:
+    - city
+    - country
+    - population
+  tags:
+  - json
+- id: i13
+  vars:
+    task: Return a JSON object with one key "colors" whose value is a list of three colors. Only the JSON.
+  expect:
+  - check: valid_json
+  - check: json_keys
+    value:
+    - colors
+  tags:
+  - json
+- id: i14
+  vars:
+    task: Write a sentence about winter that has no commas.
+  expect:
+  - check: no_commas
+  tags:
+  - format
+- id: i15
+  vars:
+    task: Write a greeting that starts with the word 'Hello' and ends with the word 'friend'.
+  expect:
+  - check: starts_with
+    value: Hello
+  - check: ends_with
+    value: friend
+  tags:
+  - format
+- id: i16
+  vars:
+    task: Write a two-line poem about rain. Exactly two lines, no title.
+  expect:
+  - check: lines
+    value: 2
+  tags:
+  - format
+- id: i17
+  vars:
+    task: Write a one-line motto for a bakery. Exactly one line, at most 8 words.
+  expect:
+  - check: lines
+    value: 1
+  - check: max_words
+    value: 8
+  tags:
+  - length
+  - format
+- id: i18
+  vars:
+    task: Explain what a database index is in exactly 20 words.
+  expect:
+  - check: exact_words
+    value: 20
+  tags:
+  - length
+- id: i19
+  vars:
+    task: Write a sentence about trains in lowercase only, with no commas, and at most 14 words.
+  expect:
+  - check: lowercase
+  - check: no_commas
+  - check: max_words
+    value: 14
+  tags:
+  - format
+  - length
+- id: i20
+  vars:
+    task: List three fruits as bullets with '-' and make sure the word 'banana' appears.
+  expect:
+  - check: bullets
+    value: 3
+  - check: contains
+    value: banana
+  tags:
+  - format
+  - keywords
+- id: i21
+  vars:
+    task: Reply with the single word 'yes' in lowercase and nothing else.
+  expect:
+  - check: lowercase
+  - check: exact_words
+    value: 1
+  - check: contains
+    value: 'yes'
+  tags:
+  - format
+- id: i22
+  vars:
+    task: Write a sentence about the ocean. It must end with the word 'forever'.
+  expect:
+  - check: ends_with
+    value: forever
+  tags:
+  - format
+- id: i23
+  vars:
+    task: Write a four-line verse about mountains. Exactly four lines.
+  expect:
+  - check: lines
+    value: 4
+  tags:
+  - format
+- id: i24
+  vars:
+    task: Return JSON with keys "title" and "tags" for a blog post about gardening. Only the JSON, no explanation.
+  expect:
+  - check: valid_json
+  - check: json_keys
+    value:
+    - title
+    - tags
+  tags:
+  - json

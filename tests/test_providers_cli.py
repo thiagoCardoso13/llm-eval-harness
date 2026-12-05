@@ -127,3 +127,16 @@ def test_cli_replay_without_recording_fails_cleanly(tmp_path):
                      str(prompt), "--model", "m", "--label", "x", "--replay", "--cache-dir",
                      str(tmp_path / "c"), "--recordings", ""])
     assert code == 1  # the case errored (no recording), and errors fail the run
+
+
+def test_load_dotenv_sets_missing_and_keeps_existing(tmp_path, monkeypatch):
+    env = tmp_path / ".env"
+    env.write_text("# comment\nLLMEVAL_A=one\nLLMEVAL_B='two'\nLLMEVAL_C=\nBAD LINE\n")
+    monkeypatch.setenv("LLMEVAL_A", "kept")
+    monkeypatch.delenv("LLMEVAL_B", raising=False)
+    monkeypatch.delenv("LLMEVAL_C", raising=False)
+    cli.load_dotenv(env)
+    import os
+    assert os.environ["LLMEVAL_A"] == "kept" and os.environ["LLMEVAL_B"] == "two"
+    assert "LLMEVAL_C" not in os.environ
+    monkeypatch.delenv("LLMEVAL_B")
